@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Rose Perfume</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            background: #000;
+            color: white;
+            font-family: Arial;
+            text-align: center;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .main-img {
+            width: 250px;
+            border-radius: 10px;
+        }
+
+        .small-img {
+            width: 380px;
+            margin: 10px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .small-img:hover {
+            transform: scale(1.1);
+        }
+
+        .price {
+            font-size: 22px;
+            color: gold;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin: 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .buy {
+            background: red;
+            color: white;
+        }
+
+        .cart {
+            background: green;
+            color: white;
+        }
+        .small-imgg {
+            width: 300px;
+            margin: 10px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Rose Luxury Perfume 🌹</h1>
+
+    <!-- MAIN IMAGE -->
+    <img id="mainImage" src="rose.jpg" class="main-img">
+
+    <!-- SMALL IMAGES -->
+    <div>
+        <img src="rose.jpg" class="small-img" onclick="changeImage(this)">
+        <img src="roses.jpg.jpg" class="small-img" onclick="changeImage(this)">
+        <img src="re.jpg" class="small-imgg" onclick="changeImage(this)">
+    </div>
+
+    <!-- PRICE -->
+    <p class="price">₹499</p>
+
+    <!-- DESCRIPTION -->
+    <p>
+        Experience the elegance of rose fragrance with a luxurious and long-lasting scent. 
+        Perfect for daily wear, parties, and special occasions.
+    </p>
+
+    <!-- HOW TO USE -->
+    <h3>How to Use 💡</h3>
+    <p>
+        Spray on pulse points like wrist and neck. 
+        Do not rub after applying for long-lasting fragrance.
+    </p>
+
+    <!-- BUTTONS -->
+    <button class="cart">Add to Cart 🛒</button>
+    <button class="buy">Buy Now ⚡</button>
+
+    <!-- WHATSAPP -->
+    <br>
+    <a href="https://wa.me/91YOURNUMBER?text=Hi%20I%20want%20Rose%20Perfume" target="_blank">
+        <button style="background: green; color:white;">
+            Order on WhatsApp 📱
+        </button>
+    </a>
+
+</div>
+
+<script>
+function changeImage(element) {
+    document.getElementById("mainImage").src = element.src;
+}
+</script>
+
+</body>
+</html>
